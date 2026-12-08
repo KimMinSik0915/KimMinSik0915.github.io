@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.2dc5de1b.css",
-    "main.js": "/static/js/main.d1df2a02.js",
+    "main.js": "/static/js/main.3dfe4769.js",
     "static/js/16.dbbd71cc.chunk.js": "/static/js/16.dbbd71cc.chunk.js",
     "static/js/225.bac76c39.chunk.js": "/static/js/225.bac76c39.chunk.js",
     "static/js/286.79ea55f2.chunk.js": "/static/js/286.79ea55f2.chunk.js",
     "static/js/550.a661d3d0.chunk.js": "/static/js/550.a661d3d0.chunk.js",
-    "static/js/557.f8aceb01.chunk.js": "/static/js/557.f8aceb01.chunk.js",
+    "static/js/557.9ce8456b.chunk.js": "/static/js/557.9ce8456b.chunk.js",
     "static/js/581.9bd59e73.chunk.js": "/static/js/581.9bd59e73.chunk.js",
     "static/js/916.1337a352.chunk.js": "/static/js/916.1337a352.chunk.js",
     "static/js/453.3ee68d74.chunk.js": "/static/js/453.3ee68d74.chunk.js",
@@ -219,12 +219,12 @@
     "static/media/move.svg": "/static/media/move.60e5f7297b939dd68871.svg",
     "static/media/search.svg": "/static/media/search.b07fc62c837e53c88911.svg",
     "main.2dc5de1b.css.map": "/static/css/main.2dc5de1b.css.map",
-    "main.d1df2a02.js.map": "/static/js/main.d1df2a02.js.map",
+    "main.3dfe4769.js.map": "/static/js/main.3dfe4769.js.map",
     "16.dbbd71cc.chunk.js.map": "/static/js/16.dbbd71cc.chunk.js.map",
     "225.bac76c39.chunk.js.map": "/static/js/225.bac76c39.chunk.js.map",
     "286.79ea55f2.chunk.js.map": "/static/js/286.79ea55f2.chunk.js.map",
     "550.a661d3d0.chunk.js.map": "/static/js/550.a661d3d0.chunk.js.map",
-    "557.f8aceb01.chunk.js.map": "/static/js/557.f8aceb01.chunk.js.map",
+    "557.9ce8456b.chunk.js.map": "/static/js/557.9ce8456b.chunk.js.map",
     "581.9bd59e73.chunk.js.map": "/static/js/581.9bd59e73.chunk.js.map",
     "916.1337a352.chunk.js.map": "/static/js/916.1337a352.chunk.js.map",
     "453.3ee68d74.chunk.js.map": "/static/js/453.3ee68d74.chunk.js.map",
@@ -236,6 +236,6 @@
   },
   "entrypoints": [
     "static/css/main.2dc5de1b.css",
-    "static/js/main.d1df2a02.js"
+    "static/js/main.3dfe4769.js"
   ]
 }
